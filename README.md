@@ -2,7 +2,7 @@
 
 # 👋 Hello !
 
-I'm **llextv** (username — I don't reveal my real name for privacy).
+I'm **llextv** (username, I don't reveal my real name for privacy).
 I'm learning to become a **Junior Full Stack Developer**, and I’m working on many projects stored in **private repositories**, for various purposes such as apps, tools, plugins, and more.
 
 ---
@@ -59,7 +59,7 @@ A mobile app (details are secret 😉).
 But you can explore the public plugin system here:
 ➡️ **[CT-PF Plugins](https://github.com/llextv/CT-PF-plugins)**
 
-### **🎯 Molkie — Open Source**
+### **🎯 Molkie - Open Source**
 
 One of my first public WebApps.
 
